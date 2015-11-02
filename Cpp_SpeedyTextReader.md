@@ -26,23 +26,3 @@
     * SplitTextLine()もしくはSplitTextLine_Safe()で分割文字で区切ったパラメータを取得できます
     * 取得したパラメータを適宜型変換するなどして用いてください
 
-## コードサンプル
-`aaaaaaa`
-`aaaaaaa`
-`aaaaaaa
- 
- class Hoge : public CSpeedyTextReader
- {
-     Hoge(...);
-     virtual Hoge();
- 
-     virtual CallbackGetTextLine(
-         char cTextLineBuf,
-         const int iTextLineLength,
-         const int iTextLineCount
-         );
- };
- 
-
-
-
